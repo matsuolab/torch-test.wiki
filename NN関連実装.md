@@ -17,3 +17,5 @@ nnのデザインパターンを綺麗にした感じ。pylearn2っぽい。
 nnでGPUを使うために必要。
 9. [fbcunn](https://github.com/facebook/fbcunn)  
 Facebook謹製のConvNetに関するライブラリ。MultiGPUとか使えるらしい。
+10. [iTorch](https://github.com/facebook/iTorch)  
+iPythonのtorch版。直接は関係ないけれど、可視化したりしながら逐次的に進めていく時には便利そう。
