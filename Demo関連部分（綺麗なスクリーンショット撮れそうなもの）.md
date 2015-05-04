@@ -27,3 +27,7 @@ stack traceback:
 
 [Face Detector](https://github.com/y0ast/VAE-Torch/blob/master/continuousva.lua)
 * 未検証
+
+[nngraph](https://github.com/torch/nngraph)
+* nnで作ったmlpを視覚化
+* Torchの特徴（拡張性が高い）というのが現れていていいかもしれない。
