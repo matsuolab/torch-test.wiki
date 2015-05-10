@@ -22,6 +22,13 @@ libraries), and (3) it should be fast.
 [fbcunn](https://github.com/facebook/fbcunn)  
 [fbcunn論文](http://arxiv.org/pdf/1412.7580v3.pdf)  
 
+### Torch上で実装されている研究
+#### NIPS 2014
+* [Joint Training of a Convolutional Network and a
+Graphical Model for Human Pose Estimation](http://papers.nips.cc/paper/5573-joint-training-of-a-convolutional-network-and-a-graphical-model-for-human-pose-estimation.pdf)
+#### Arxiv
+[fbcunn論文](http://arxiv.org/pdf/1412.7580v3.pdf)  
+
 ### 参考
 * [Torch7: A Matlab-like Environment for Machine Learning](http://cs.nyu.edu/~koray/files/2011_torch7_nipsw.pdf)<-おそらく初出論文
 * [Implementing Neural Networks Efficiently](http://ronan.collobert.com/pub/matos/2012_implementingnn_springer.pdf) <-メイン開発者の Ronan Collobert 氏による Torch7 の解説です．ソフトウェア全体のアーキテクチャや， Lua を採用した理由，実際のパフォーマンスなどがまとめられています，
